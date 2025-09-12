@@ -51,6 +51,12 @@ A personal dashboard for backtesting trading strategies on historical data and a
 
 ---
 
+### [Phantasialand Crowd Level Prediction](https://github.com/robinkng02/phantasialand-crowd-prediction)
+An end-to-end machine learning project that scrapes, processes, and models data to predict daily crowd levels at Germany's Phantasialand theme park.
+- **Technologies:** Python, LightGBM, Pandas, SQLite, Beautiful Soup, Open-Meteo API
+- **Features:** Automated scraping pipeline, advanced feature engineering with weather and holiday interactions, and a hyperparameter-tuned Gradient Boosting model for accurate forecasting.
+---
+
 ## 📫 Let's Connect
 
 I'm always open to discussing new projects, creative ideas, or opportunities. Feel free to connect with me!
