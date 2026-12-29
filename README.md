@@ -37,6 +37,14 @@ While my professional background is in fullstack development, I dedicate my pers
 
 *While most of my day-to-day development takes place in privately-hosted environments, I use this profile as a curated portfolio to showcase some of my key projects.*
 
+### [Makalu – Chess Engine](https://github.com/robinkng02/makalu)
+A strong UCI chess engine written in Rust, with an NNUE network trained only on its own self-play games. About 3570 Elo on the CCRL Blitz scale (version 0.7.0, own estimate; no official rating yet).
+- **Technologies:** Rust, PyTorch (network training), NNUE, SIMD (AVX2 / NEON)
+- **Features:** Alpha-beta search, Chess960 support, releases for Windows, Linux, macOS and Android, [plays on Lichess as MakaluEngine](https://lichess.org/@/MakaluEngine).
+- The code was co-written with Claude (AI) under my direction.
+
+---
+
 ### [WallStreetBets Sentiment Analysis Pipeline](https://github.com/robinkng02/wsb-sentiment-analysis)
 A fully automated, end-to-end pipeline that extracts, analyzes, and visualizes market sentiment from Reddit in real-time using custom-trained NLP models.
 - **Technologies:** Python, spaCy, Transformers (T5), Streamlit, SQLite
